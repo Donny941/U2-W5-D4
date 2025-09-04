@@ -25,10 +25,13 @@ main {
 }
 .parole {
   position: relative;
+  min-width: 140px;
+  min-height: 19px;
+  display: inline-block;
 }
-.base {
+/* .base {
   opacity: 0;
-}
+} */
 i {
   color: #6a889c;
   position: absolute;
@@ -144,11 +147,11 @@ i {
 .firstMove,
 .secondMove,
 .thirdMove {
-  animation: wordRotate 6s ease infinite;
+  animation: wordRotate 6s ease both infinite;
 }
 .secondMove {
-  animation: wordRotate 6s 2s ease infinite;
+  animation-delay: 2s;
 }
 .thirdMove {
-  animation: wordRotate 6s 4s ease infinite;
+  animation-delay: 4s;
 }
