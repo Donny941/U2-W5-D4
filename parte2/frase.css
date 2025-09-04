@@ -7,4 +7,148 @@
 6 animare le altre 2 parole
 7 ritardare progressivamente l'animazione delle altre 2 parole 
 */
+body {
+  font-family: "Bree Serif";
+  font-style: normal;
+  font-weight: 500;
+  line-height: 25px;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+#testoAlternato {
+  border: 2px solid black;
+  padding: 1rem;
+}
+.parole {
+  position: relative;
+}
+.base {
+  opacity: 0;
+}
+i {
+  color: #6a889c;
+  position: absolute;
+  top: -1;
+  left: 0;
+}
+.first {
+  position: absolute;
+  opacity: 1;
+}
+.second {
+  position: absolute;
+  opacity: 0;
+  translate: 0px -100px;
+}
+.third {
+  position: absolute;
+  opacity: 0;
+}
+/* Tutto buggato troppe animazioni credo */
 
+/* @keyframes firstWord {
+  0% {
+    translate: 0px 0px;
+  }
+  5% {
+    opacity: 0;
+  }
+  25% {
+    translate: 0px 100px;
+    opacity: 0;
+  }
+  50% {
+    translate: 0px -100px;
+    opacity: 0;
+  }
+  75% {
+    translate: 0px -15px;
+    opacity: 0;
+  }
+  85% {
+    translate: 0px -15px;
+    opacity: 0;
+  }
+  100% {
+    translate: 0px 0px;
+    opacity: 1;
+  }
+}
+@keyframes secondWord {
+  0% {
+    translate: 0px -15px;
+  }
+  5% {
+    translate: 0px 0px;
+    opacity: 1;
+  }
+  10% {
+    opacity: 0;
+  }
+  35% {
+    translate: 0px 100px;
+    opacity: 0;
+  }
+}
+@keyframes thirdWord {
+  0% {
+    translate: 0px -15px;
+  }
+  5% {
+    translate: 0px 0px;
+    opacity: 1;
+  }
+  10% {
+    opacity: 0;
+  }
+  35% {
+    translate: 0px 100px;
+    opacity: 0;
+  }
+}
+
+.firstMove {
+  animation: firstWord 5s 1s ease both infinite;
+}
+.secondMove {
+  animation: secondWord 5s 2s ease both infinite;
+}
+.thirdMove {
+  animation: thirdWord 6s 3s ease both infinite;
+} */
+
+@keyframes wordRotate {
+  0% {
+    opacity: 0;
+    translate: 0px -20px;
+  }
+  5% {
+    opacity: 1;
+    translate: 0px 0px;
+  }
+  30% {
+    opacity: 1;
+    translate: 0px 0px;
+  }
+  35% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.firstMove,
+.secondMove,
+.thirdMove {
+  animation: wordRotate 6s ease infinite;
+}
+.secondMove {
+  animation: wordRotate 6s 2s ease infinite;
+}
+.thirdMove {
+  animation: wordRotate 6s 4s ease infinite;
+}
